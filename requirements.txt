@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+-e .[mcp]
+# tests
+pytest>=8.0
+pytest-asyncio>=0.24
